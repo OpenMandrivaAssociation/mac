@@ -64,7 +64,6 @@ Development files for Monkey's Audio Codec and decompressor.
 
 # Fix README file
 tr -d '\r' <Readme.txt >README
-iconv -f iso8859-1 -t utf-8 README > README.conv && mv -f README.conv README
 
 
 %build
