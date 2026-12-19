@@ -1,20 +1,20 @@
 %define	oname	MAC
-%define oversion 1325
+%define oversion 1372
 
 %define		major	16
 %define		libname	%mklibname %{name} %{major}
 
 Summary:	APE codec and decompressor
 Name:	mac
-Version:	13.25
+Version:	13.72
 Release:	1
-License:	BSD
+License:	BSD-3-Clause
 Group:	Sound/Utilities
 Url:		https://www.monkeysaudio.com/index.html
 Source0:	https://monkeysaudio.com/files/%{oname}_%{oversion}_SDK.zip
-BuildRequires:		cmake
-BuildRequires:		ninja
-BuildRequires:		unzip
+BuildRequires:	cmake
+BuildRequires:	ninja
+BuildRequires:	unzip
 
 %description
 Monkey’s Audio is a fast and easy way to compress digital music. Unlike
