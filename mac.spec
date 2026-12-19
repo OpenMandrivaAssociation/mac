@@ -1,7 +1,7 @@
 %define	oname	MAC
 %define oversion 1372
 
-%define		major	16
+%define		major	17
 %define		libname	%mklibname %{name} %{major}
 
 Summary:	APE codec and decompressor
